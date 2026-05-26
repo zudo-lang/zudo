@@ -1,0 +1,19 @@
+[package]
+  authors = [
+    "Dani Meza <sea2horses@gmail.com>",
+    "Joaquín Zúñiga <jp.zuniga.dev@gmail.com>",
+  ]
+
+  edition = "2024"
+  license = "GPL-3.0-or-later"
+  name    = "zudo-lang"
+  version = "0.0.1"
+
+[dependencies]
+
+[profile.release]
+  codegen-units = 1
+  lto           = true
+  opt-level     = 3
+  panic         = "abort"
+  strip         = "symbols"

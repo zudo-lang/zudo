@@ -1,0 +1,9 @@
+# rustc
+debug
+target
+
+# local vscode settings
+.vscode/settings.json
+
+# nix
+.direnv
