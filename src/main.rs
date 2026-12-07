@@ -1,3 +1,11 @@
+mod lexer;
+
 fn main() {
-    println!("Hello, world!");
+    let lex = lexer::Lexer::new(
+        "Algoritmo HolaMundo
+            Escribir \"Hola, Mundo!\"
+        FinAlgoritmo",
+    );
+
+    println!("{:#?}", lex.tokenize().unwrap());
 }
